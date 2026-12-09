@@ -1,3 +1,4 @@
+
 plugins {
     id 'com.android.application'
 }
@@ -12,6 +13,15 @@ android {
         targetSdk 35
         versionCode 1
         versionName '2.4'
+    }
+
+    sourceSets {
+        main {
+            manifest.srcFile 'src/main/src/main/AndroidManifest.xml'
+            java.srcDirs = ['src/main/src/main/java']
+            res.srcDirs = ['src/main/src/main/res']
+            assets.srcDirs = ['src/main/src/main/assets']
+        }
     }
 
     compileOptions {
